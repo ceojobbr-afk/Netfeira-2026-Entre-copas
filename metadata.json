@@ -1,0 +1,6 @@
+{
+  "name": "7ª Copa Entre Redes De Marchi 2026 - Etapa NETFEIRA",
+  "description": "Aplicativo oficial de inscrição para a 7ª Copa Entre Redes De Marchi 2026 - Etapa NETFEIRA sob coordenação de Sérgio Bernal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
